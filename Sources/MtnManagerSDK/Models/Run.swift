@@ -22,7 +22,7 @@ public struct Run: Sendable, Codable, Hashable {
     public var difficulty: RunDifficulty
     /** Current operational status (open, closed, on_hold, or unknown). */
     public var status: RunStatus
-    /** When the run was last groomed.  `null` if not groomed this season (since the snow year began: Aug 1, or  Jan 1 in the southern hemisphere), or if the runs grooming feature is disabled. */
+    /** When the run was last groomed.  `null` if not groomed this season (since the snow year began: Aug 1, or  Jan 1 in the southern hemisphere), if the run is closed, or if the runs  grooming feature is disabled. */
     public var lastGroomed: Date?
     /** Whether the run has been groomed since the resort last closed (or,  for a resort with no operating hours set, within the last 24 hours). */
     public var groomedToday: Bool

@@ -42,9 +42,9 @@ public struct Lift: Sendable, Codable, Hashable {
     public var status: LiftStatus
     /** Current estimated wait time in minutes, if available.  Always `null` when the lift is closed. */
     public var waitTimeMinutes: Int64?
-    /** Today's scheduled opening time in 24-hour format (HH:MM), in resort's local timezone.  `null` if the lift has no scheduled hours for today. */
+    /** Today's opening time in 24-hour format (HH:MM), in the resort's local timezone.  Omitted when the lift has no schedule, or isn't scheduled to open today. */
     public var opensAt: String?
-    /** Today's scheduled closing time in 24-hour format (HH:MM), in resort's local timezone.  `null` if the lift has no scheduled hours for today. */
+    /** Today's closing time in 24-hour format (HH:MM), in the resort's local timezone.  Omitted when the lift has no schedule, or isn't scheduled to open today. */
     public var closesAt: String?
     /** UUID of the area this lift belongs to, if assigned. */
     public var areaUuid: String?

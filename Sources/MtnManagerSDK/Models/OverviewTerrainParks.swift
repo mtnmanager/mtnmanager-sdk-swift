@@ -12,11 +12,11 @@ public struct OverviewTerrainParks: Sendable, Codable, Hashable {
 
     /** Number of terrain parks currently open.  Not included if the terrain parks status feature is disabled. */
     public var `open`: Int64?
-    /** Number of terrain parks groomed since the resort last closed (see  `groomed_today`).  Not included if the terrain park grooming feature is disabled. */
+    /** Number of terrain parks groomed since the resort last closed (see  `groomed_today`). Closed terrain parks are not counted.  Not included if the terrain park grooming feature is disabled. */
     public var groomed: Int64?
     /** Total number of terrain parks at the resort. */
     public var total: Int64
-    /** When the most recent update to terrain park status was made. */
+    /** When the most recent update to terrain park status or grooming was  made: the latest of the parks' own updates and their `last_groomed`. */
     public var updatedAt: Date
 
     public init(`open`: Int64? = nil, groomed: Int64? = nil, total: Int64, updatedAt: Date) {

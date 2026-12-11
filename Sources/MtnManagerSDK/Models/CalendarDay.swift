@@ -24,19 +24,16 @@ public struct CalendarDay: Sendable, Codable, Hashable {
     public var closesAt: String?
     /** Optional reason code for closure. */
     public var closureReason: ClosureReason?
-    /** Special event for this day. */
-    public var specialEvent: String?
     /** Per-amenity hours for this day. Only included when amenity hours are configured. */
     public var amenities: [AmenityCalendarEntry]?
 
-    public init(date: Date, dayOfWeek: DayOfWeek, isOpen: Bool, opensAt: String? = nil, closesAt: String? = nil, closureReason: ClosureReason? = nil, specialEvent: String? = nil, amenities: [AmenityCalendarEntry]? = nil) {
+    public init(date: Date, dayOfWeek: DayOfWeek, isOpen: Bool, opensAt: String? = nil, closesAt: String? = nil, closureReason: ClosureReason? = nil, amenities: [AmenityCalendarEntry]? = nil) {
         self.date = date
         self.dayOfWeek = dayOfWeek
         self.isOpen = isOpen
         self.opensAt = opensAt
         self.closesAt = closesAt
         self.closureReason = closureReason
-        self.specialEvent = specialEvent
         self.amenities = amenities
     }
 
@@ -47,7 +44,6 @@ public struct CalendarDay: Sendable, Codable, Hashable {
         case opensAt = "opens_at"
         case closesAt = "closes_at"
         case closureReason = "closure_reason"
-        case specialEvent = "special_event"
         case amenities
     }
 
@@ -61,7 +57,6 @@ public struct CalendarDay: Sendable, Codable, Hashable {
         try container.encodeIfPresent(opensAt, forKey: .opensAt)
         try container.encodeIfPresent(closesAt, forKey: .closesAt)
         try container.encodeIfPresent(closureReason, forKey: .closureReason)
-        try container.encodeIfPresent(specialEvent, forKey: .specialEvent)
         try container.encodeIfPresent(amenities, forKey: .amenities)
     }
 }

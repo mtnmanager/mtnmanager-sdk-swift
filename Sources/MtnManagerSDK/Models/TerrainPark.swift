@@ -20,7 +20,7 @@ public struct TerrainPark: Sendable, Codable, Hashable {
     public var number: Int?
     /** Current operational status (open, closed, on_hold, or unknown). */
     public var status: TerrainParkStatus
-    /** When the terrain park was last groomed.  `null` if not groomed this season (since the snow year began: Aug 1, or  Jan 1 in the southern hemisphere), or if the terrain park grooming feature  is disabled. */
+    /** When the terrain park was last groomed.  `null` if not groomed this season (since the snow year began: Aug 1, or  Jan 1 in the southern hemisphere), if the terrain park is closed, or if  the terrain park grooming feature is disabled. */
     public var lastGroomed: Date?
     /** Whether the terrain park has been groomed since the resort last closed  (or, for a resort with no operating hours set, within the last 24 hours). */
     public var groomedToday: Bool

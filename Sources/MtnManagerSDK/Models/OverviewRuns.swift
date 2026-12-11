@@ -12,7 +12,7 @@ public struct OverviewRuns: Sendable, Codable, Hashable {
 
     /** Number of runs currently open.  Not included if the runs status feature is disabled. */
     public var `open`: Int64?
-    /** Number of runs groomed since the resort last closed (see `groomed_today`).  Not included if the runs grooming feature is disabled. */
+    /** Number of runs groomed since the resort last closed (see `groomed_today`).  Closed runs are not counted.  Not included if the runs grooming feature is disabled. */
     public var groomed: Int64?
     /** Total number of runs at the resort. */
     public var total: Int64
@@ -20,7 +20,7 @@ public struct OverviewRuns: Sendable, Codable, Hashable {
     public var openAcres: Int64?
     /** Total acres of all runs.  Not included if acres are not tracked. */
     public var totalAcres: Int64?
-    /** When the most recent update to run status was made. */
+    /** When the most recent update to run status or grooming was made: the  latest of the runs' own updates and their `last_groomed`. */
     public var updatedAt: Date
 
     public init(`open`: Int64? = nil, groomed: Int64? = nil, total: Int64, openAcres: Int64? = nil, totalAcres: Int64? = nil, updatedAt: Date) {
