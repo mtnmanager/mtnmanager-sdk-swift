@@ -16,17 +16,21 @@ public struct OperatingHours: Sendable, Codable, Hashable {
     public var calendarDays: [CalendarDay]
     /** Per-amenity operating schedules. Only included when amenity hours are configured. */
     public var amenitySchedules: [AmenitySchedule]?
+    /** Per-lift operating schedules, in lift number order. Only included when  lift hours are configured. */
+    public var liftSchedules: [LiftSchedule]?
 
-    public init(schedules: [Schedule], calendarDays: [CalendarDay], amenitySchedules: [AmenitySchedule]? = nil) {
+    public init(schedules: [Schedule], calendarDays: [CalendarDay], amenitySchedules: [AmenitySchedule]? = nil, liftSchedules: [LiftSchedule]? = nil) {
         self.schedules = schedules
         self.calendarDays = calendarDays
         self.amenitySchedules = amenitySchedules
+        self.liftSchedules = liftSchedules
     }
 
     public enum CodingKeys: String, CodingKey, CaseIterable {
         case schedules
         case calendarDays = "calendar_days"
         case amenitySchedules = "amenity_schedules"
+        case liftSchedules = "lift_schedules"
     }
 
     // Encodable protocol methods
@@ -36,6 +40,7 @@ public struct OperatingHours: Sendable, Codable, Hashable {
         try container.encode(schedules, forKey: .schedules)
         try container.encode(calendarDays, forKey: .calendarDays)
         try container.encodeIfPresent(amenitySchedules, forKey: .amenitySchedules)
+        try container.encodeIfPresent(liftSchedules, forKey: .liftSchedules)
     }
 }
 

@@ -21,10 +21,12 @@ All URIs are relative to *https://your-resort.mtnmanager.com*
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
 *MtnManagerAPI* | [**getAmenities**](docs/MtnManagerAPI.md#getamenities) | **GET** /api/v1/report/amenities | Get amenities
+*MtnManagerAPI* | [**getAppContent**](docs/MtnManagerAPI.md#getappcontent) | **GET** /api/v1/report/app/content | Get app content
 *MtnManagerAPI* | [**getAppReport**](docs/MtnManagerAPI.md#getappreport) | **GET** /api/v1/report/app | Get app report
 *MtnManagerAPI* | [**getFullReport**](docs/MtnManagerAPI.md#getfullreport) | **GET** /api/v1/report | Get full report
 *MtnManagerAPI* | [**getHours**](docs/MtnManagerAPI.md#gethours) | **GET** /api/v1/report/hours | Get operating hours
 *MtnManagerAPI* | [**getLifts**](docs/MtnManagerAPI.md#getlifts) | **GET** /api/v1/report/lifts | Get lifts
+*MtnManagerAPI* | [**getMenus**](docs/MtnManagerAPI.md#getmenus) | **GET** /api/v1/report/amenities/menus | Get menus
 *MtnManagerAPI* | [**getOverview**](docs/MtnManagerAPI.md#getoverview) | **GET** /api/v1/report/overview | Get overview
 *MtnManagerAPI* | [**getParkingLots**](docs/MtnManagerAPI.md#getparkinglots) | **GET** /api/v1/report/parking-lots | Get parking lots
 *MtnManagerAPI* | [**getRuns**](docs/MtnManagerAPI.md#getruns) | **GET** /api/v1/report/runs | Get runs
@@ -41,12 +43,21 @@ Class | Method | HTTP request | Description
 
 ## Documentation For Models
 
+ - [Allergen](docs/Allergen.md)
  - [Amenity](docs/Amenity.md)
  - [AmenityCalendarEntry](docs/AmenityCalendarEntry.md)
  - [AmenityCategory](docs/AmenityCategory.md)
+ - [AmenityMenuSummary](docs/AmenityMenuSummary.md)
  - [AmenitySchedule](docs/AmenitySchedule.md)
  - [AmenityStatus](docs/AmenityStatus.md)
  - [AppConfig](docs/AppConfig.md)
+ - [AppContent](docs/AppContent.md)
+ - [AppContentImage](docs/AppContentImage.md)
+ - [AppContentImageVariant](docs/AppContentImageVariant.md)
+ - [AppContentLink](docs/AppContentLink.md)
+ - [AppEvent](docs/AppEvent.md)
+ - [AppEventDate](docs/AppEventDate.md)
+ - [AppNewsArticle](docs/AppNewsArticle.md)
  - [AppReport](docs/AppReport.md)
  - [CalendarDay](docs/CalendarDay.md)
  - [ClosureReason](docs/ClosureReason.md)
@@ -57,6 +68,7 @@ Class | Method | HTTP request | Description
  - [DailyForecastImperial](docs/DailyForecastImperial.md)
  - [DailyForecastMetric](docs/DailyForecastMetric.md)
  - [DayOfWeek](docs/DayOfWeek.md)
+ - [DietaryTag](docs/DietaryTag.md)
  - [EntityImage](docs/EntityImage.md)
  - [FeatureSize](docs/FeatureSize.md)
  - [FeatureType](docs/FeatureType.md)
@@ -71,10 +83,19 @@ Class | Method | HTTP request | Description
  - [LabelOffset](docs/LabelOffset.md)
  - [Language](docs/Language.md)
  - [Lift](docs/Lift.md)
+ - [LiftCalendarEntry](docs/LiftCalendarEntry.md)
+ - [LiftSchedule](docs/LiftSchedule.md)
  - [LiftStatus](docs/LiftStatus.md)
  - [LiftType](docs/LiftType.md)
  - [LinkedLift](docs/LinkedLift.md)
  - [MarkerIcon](docs/MarkerIcon.md)
+ - [Menu](docs/Menu.md)
+ - [MenuAvailability](docs/MenuAvailability.md)
+ - [MenuItem](docs/MenuItem.md)
+ - [MenuKind](docs/MenuKind.md)
+ - [MenuPdf](docs/MenuPdf.md)
+ - [MenuPriceVariant](docs/MenuPriceVariant.md)
+ - [MenuSection](docs/MenuSection.md)
  - [MobileAppBanner](docs/MobileAppBanner.md)
  - [OperatingHours](docs/OperatingHours.md)
  - [Overview](docs/Overview.md)

@@ -5,10 +5,12 @@ All URIs are relative to *https://your-resort.mtnmanager.com*
 Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**getAmenities**](MtnManagerAPI.md#getamenities) | **GET** /api/v1/report/amenities | Get amenities
+[**getAppContent**](MtnManagerAPI.md#getappcontent) | **GET** /api/v1/report/app/content | Get app content
 [**getAppReport**](MtnManagerAPI.md#getappreport) | **GET** /api/v1/report/app | Get app report
 [**getFullReport**](MtnManagerAPI.md#getfullreport) | **GET** /api/v1/report | Get full report
 [**getHours**](MtnManagerAPI.md#gethours) | **GET** /api/v1/report/hours | Get operating hours
 [**getLifts**](MtnManagerAPI.md#getlifts) | **GET** /api/v1/report/lifts | Get lifts
+[**getMenus**](MtnManagerAPI.md#getmenus) | **GET** /api/v1/report/amenities/menus | Get menus
 [**getOverview**](MtnManagerAPI.md#getoverview) | **GET** /api/v1/report/overview | Get overview
 [**getParkingLots**](MtnManagerAPI.md#getparkinglots) | **GET** /api/v1/report/parking-lots | Get parking lots
 [**getRuns**](MtnManagerAPI.md#getruns) | **GET** /api/v1/report/runs | Get runs
@@ -59,6 +61,54 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**[Amenity]**](Amenity.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **getAppContent**
+```swift
+    open class func getAppContent(acceptLanguage: String? = nil, completion: @escaping (_ data: AppContent?, _ error: Error?) -> Void)
+```
+
+Get app content
+
+### Example
+```swift
+// The following code samples are still beta. For any issue, please report via http://github.com/OpenAPITools/openapi-generator/issues/new
+import MtnManagerSDK
+
+let acceptLanguage = "acceptLanguage_example" // String | Preferred language and optional region for human-readable strings in the response (e.g. operating hours summaries, weather conditions). Supports `en`, `fr`, `de`, `it`, and `es`, with optional region tags such as `fr-CA` or `de-CH`. Defaults to English when omitted or unsupported. (optional)
+
+// Get app content
+MtnManagerAPI.getAppContent(acceptLanguage: acceptLanguage) { (response, error) in
+    guard error == nil else {
+        print(error)
+        return
+    }
+
+    if (response) {
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **acceptLanguage** | **String** | Preferred language and optional region for human-readable strings in the response (e.g. operating hours summaries, weather conditions). Supports &#x60;en&#x60;, &#x60;fr&#x60;, &#x60;de&#x60;, &#x60;it&#x60;, and &#x60;es&#x60;, with optional region tags such as &#x60;fr-CA&#x60; or &#x60;de-CH&#x60;. Defaults to English when omitted or unsupported. | [optional] 
+
+### Return type
+
+[**AppContent**](AppContent.md)
 
 ### Authorization
 
@@ -251,6 +301,54 @@ Name | Type | Description  | Notes
 ### Return type
 
 [**[Lift]**](Lift.md)
+
+### Authorization
+
+No authorization required
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json
+
+[[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
+
+# **getMenus**
+```swift
+    open class func getMenus(acceptLanguage: String? = nil, completion: @escaping (_ data: [Menu]?, _ error: Error?) -> Void)
+```
+
+Get menus
+
+### Example
+```swift
+// The following code samples are still beta. For any issue, please report via http://github.com/OpenAPITools/openapi-generator/issues/new
+import MtnManagerSDK
+
+let acceptLanguage = "acceptLanguage_example" // String | Preferred language and optional region for human-readable strings in the response (e.g. operating hours summaries, weather conditions). Supports `en`, `fr`, `de`, `it`, and `es`, with optional region tags such as `fr-CA` or `de-CH`. Defaults to English when omitted or unsupported. (optional)
+
+// Get menus
+MtnManagerAPI.getMenus(acceptLanguage: acceptLanguage) { (response, error) in
+    guard error == nil else {
+        print(error)
+        return
+    }
+
+    if (response) {
+        dump(response)
+    }
+}
+```
+
+### Parameters
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **acceptLanguage** | **String** | Preferred language and optional region for human-readable strings in the response (e.g. operating hours summaries, weather conditions). Supports &#x60;en&#x60;, &#x60;fr&#x60;, &#x60;de&#x60;, &#x60;it&#x60;, and &#x60;es&#x60;, with optional region tags such as &#x60;fr-CA&#x60; or &#x60;de-CH&#x60;. Defaults to English when omitted or unsupported. | [optional] 
+
+### Return type
+
+[**[Menu]**](Menu.md)
 
 ### Authorization
 
